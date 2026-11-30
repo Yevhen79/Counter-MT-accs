@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "accounts": [
     {
       "label": "MT4 Market",
@@ -25,8 +25,8 @@
       "label": "MT5 Market",
       "platform": "mt5",
       "account": "550459323",
-      "total": 283,
-      "full": 258,
+      "total": 284,
+      "full": 259,
       "closeonly": 20,
       "disabled": 5,
       "error": null
@@ -35,8 +35,8 @@
       "label": "MT5 Instant",
       "platform": "mt5",
       "account": "555105689",
-      "total": 296,
-      "full": 272,
+      "total": 297,
+      "full": 273,
       "closeonly": 21,
       "disabled": 3,
       "error": null
@@ -55,8 +55,8 @@
       "label": "MT5 Market (Cyprus)",
       "platform": "mt5",
       "account": "560033299",
-      "total": 283,
-      "full": 258,
+      "total": 284,
+      "full": 259,
       "closeonly": 20,
       "disabled": 5,
       "error": null
