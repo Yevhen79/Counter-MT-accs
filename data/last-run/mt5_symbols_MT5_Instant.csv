@@ -72,7 +72,7 @@ XAUEUR,FULL,0,Spot Metals
 XAUXAG,FULL,0,Spot Metals
 XAUUSD.i,FULL,0,Spot Metals
 XAGUSD.i,FULL,0,Spot Metals
-XAUT,FULL,0,Spot Metals
+XAUT,CLOSEONLY,0,Spot Metals
 ADAUSD,FULL,0,Crypto
 APEUSD,FULL,0,Crypto
 ATMUSD,FULL,0,Crypto

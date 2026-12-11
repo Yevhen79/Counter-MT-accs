@@ -1,38 +1,38 @@
 [
   {
-    "full": 256,
-    "total_marketwatch": 6,
-    "account": "730232800",
-    "symbol": "EURUSD",
-    "total": 270,
     "server": "ForexClub-MT4 Market Real 2 Server",
-    "disabled": 1,
-    "label": "MT4 Market",
-    "closeonly": 13,
-    "full_marketwatch": 6
-  },
-  {
-    "full": 264,
     "total_marketwatch": 6,
-    "account": "710268540",
-    "symbol": "EURUSD",
-    "total": 277,
-    "server": "ForexClub-MT4 Real 2 Server",
-    "disabled": 0,
-    "label": "MT4 Instant",
+    "disabled": 1,
     "closeonly": 13,
-    "full_marketwatch": 6
+    "label": "MT4 Market",
+    "account": "730232800",
+    "total": 270,
+    "full_marketwatch": 6,
+    "symbol": "EURUSD",
+    "full": 256
   },
   {
-    "full": 256,
-    "total_marketwatch": 4,
-    "account": "950131906",
-    "symbol": "EURUSD",
-    "total": 269,
-    "server": "LibertexCom-MT4 Market Real Server",
+    "server": "ForexClub-MT4 Real 2 Server",
+    "total_marketwatch": 6,
     "disabled": 0,
-    "label": "MT4 Market (Cyprus)",
     "closeonly": 13,
-    "full_marketwatch": 4
+    "label": "MT4 Instant",
+    "account": "710268540",
+    "total": 277,
+    "full_marketwatch": 6,
+    "symbol": "EURUSD",
+    "full": 264
+  },
+  {
+    "server": "LibertexCom-MT4 Market Real Server",
+    "total_marketwatch": 4,
+    "disabled": 0,
+    "closeonly": 13,
+    "label": "MT4 Market (Cyprus)",
+    "account": "950131906",
+    "total": 269,
+    "full_marketwatch": 4,
+    "symbol": "EURUSD",
+    "full": 256
   }
 ]
