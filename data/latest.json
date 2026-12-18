@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "accounts": [
     {
       "label": "MT4 Market",
@@ -26,8 +26,8 @@
       "platform": "mt5",
       "account": "550459323",
       "total": 284,
-      "full": 258,
-      "closeonly": 21,
+      "full": 259,
+      "closeonly": 20,
       "disabled": 5,
       "error": null
     },
@@ -36,8 +36,8 @@
       "platform": "mt5",
       "account": "555105689",
       "total": 297,
-      "full": 272,
-      "closeonly": 22,
+      "full": 273,
+      "closeonly": 21,
       "disabled": 3,
       "error": null
     },
@@ -56,8 +56,8 @@
       "platform": "mt5",
       "account": "560033299",
       "total": 284,
-      "full": 258,
-      "closeonly": 21,
+      "full": 259,
+      "closeonly": 20,
       "disabled": 5,
       "error": null
     }
