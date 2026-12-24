@@ -283,9 +283,9 @@ SUSHIUSD,FULL,0,Crypto
 WLDUSD,FULL,0,Crypto
 ANT,FULL,0,Stocks Technologies
 XAUT,FULL,0,Spot Metals
-sDump_1000,DISABLED,0,Synthetics
-sPump_1000,DISABLED,0,Synthetics
-sVolatility_100,DISABLED,0,Synthetics
-sVolatility_25,DISABLED,0,Synthetics
-sVolatility_50,DISABLED,0,Synthetics
-sVolatility_75,DISABLED,0,Synthetics
+sDump_1000,FULL,0,Synthetics
+sPump_1000,FULL,0,Synthetics
+sVolatility_100,FULL,0,Synthetics
+sVolatility_25,FULL,0,Synthetics
+sVolatility_50,FULL,0,Synthetics
+sVolatility_75,FULL,0,Synthetics

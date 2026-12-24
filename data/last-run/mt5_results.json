@@ -1,38 +1,38 @@
 [
   {
-    "full": 259,
-    "total": 290,
     "account": "550459323",
-    "disabled": 11,
-    "closeonly": 20,
-    "full_marketwatch": 11,
-    "total_marketwatch": 11,
+    "server": "ForexClub-MT5 Real Server",
     "label": "MT5 Market",
-    "symbol": "EURUSD",
-    "server": "ForexClub-MT5 Real Server"
-  },
-  {
-    "full": 273,
-    "total": 303,
-    "account": "555105689",
-    "disabled": 9,
-    "closeonly": 21,
-    "full_marketwatch": 11,
-    "total_marketwatch": 11,
-    "label": "MT5 Instant",
-    "symbol": "EURUSD",
-    "server": "ForexClub-MT5 Instant Real Server"
-  },
-  {
-    "full": 259,
-    "total": 284,
-    "account": "560033299",
+    "total": 290,
     "disabled": 5,
-    "closeonly": 20,
-    "full_marketwatch": 20,
-    "total_marketwatch": 20,
-    "label": "MT5 Market (Cyprus)",
     "symbol": "EURUSD",
-    "server": "LibertexCom-MT5 Real Server"
+    "closeonly": 20,
+    "total_marketwatch": 11,
+    "full": 265,
+    "full_marketwatch": 11
+  },
+  {
+    "account": "555105689",
+    "server": "ForexClub-MT5 Instant Real Server",
+    "label": "MT5 Instant",
+    "total": 303,
+    "disabled": 3,
+    "symbol": "EURUSD",
+    "closeonly": 21,
+    "total_marketwatch": 11,
+    "full": 279,
+    "full_marketwatch": 11
+  },
+  {
+    "account": "560033299",
+    "server": "LibertexCom-MT5 Real Server",
+    "label": "MT5 Market (Cyprus)",
+    "total": 284,
+    "disabled": 5,
+    "symbol": "EURUSD",
+    "closeonly": 20,
+    "total_marketwatch": 20,
+    "full": 259,
+    "full_marketwatch": 20
   }
 ]
