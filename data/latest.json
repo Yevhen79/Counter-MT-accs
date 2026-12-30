@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "accounts": [
     {
       "label": "MT4 Market",
@@ -25,18 +25,18 @@
       "label": "MT5 Market",
       "platform": "mt5",
       "account": "550459323",
-      "total": 290,
-      "full": 265,
-      "closeonly": 20,
-      "disabled": 5,
+      "total": 262,
+      "full": 241,
+      "closeonly": 19,
+      "disabled": 2,
       "error": null
     },
     {
       "label": "MT5 Instant",
       "platform": "mt5",
       "account": "555105689",
-      "total": 303,
-      "full": 279,
+      "total": 302,
+      "full": 278,
       "closeonly": 21,
       "disabled": 3,
       "error": null

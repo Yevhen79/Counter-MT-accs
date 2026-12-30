@@ -44,21 +44,16 @@ USDSGD,FULL,0,FX Exotics
 XAGUSD,FULL,1,Spot Metals
 XAUUSD,FULL,1,Spot Metals
 Alcoa,FULL,0,Stocks Materials
-Adobe,FULL,0,Stocks Technologies
-Amazon,FULL,0,Stocks Technologies
-Apple,FULL,0,Stocks Technologies
 American_Express,FULL,0,Stocks Finance
 Boeing,FULL,0,Stocks Industrials
 Alibaba,FULL,0,Stocks Consumer Services
 Banco_Santander,FULL,0,Stocks Finance
 Bank_of_America,FULL,0,Stocks Finance
 Bayer,FULL,0,Stocks Healthcare
-Baidu,FULL,0,Stocks Technologies
 BMW,FULL,0,Stocks Automobile industries
 Citigroup,FULL,0,Stocks Finance
 Caterpillar,FULL,0,Stocks Industrials
 AT&T,FULL,0,Stocks Telecommunications
-Cisco,FULL,0,Stocks Technologies
 Daimler,FULL,0,Stocks Automobile industries
 Deutsche_Bank,FULL,0,Stocks Finance
 Disney,FULL,0,Stocks Consumer Services
@@ -68,31 +63,20 @@ ENI,FULL,0,Stocks Energy
 Ethan_Allen,FULL,0,Stocks Luxury
 Ferrari,FULL,0,Stocks Automobile industries
 Ford,FULL,0,Stocks Automobile industries
-Dropbox,FULL,0,Stocks Technologies
 Exxon,FULL,0,Stocks Energy
 General_Electrics,FULL,0,Stocks Industrials
-Google,FULL,0,Stocks Technologies
 Goldman_Sachs,FULL,0,Stocks Finance
 Home_Depot,FULL,0,Stocks Consumer Services
 Harley_Davidson,FULL,0,Stocks Automobile industries
-Hewlett_Packard,FULL,0,Stocks Technologies
-IBM,FULL,0,Stocks Technologies
 Adidas,FULL,0,Stocks Consumer Goods
 Coca-Cola,FULL,0,Stocks Consumer Goods
 IndiTex,DISABLED,0,Stocks Consumer Goods
-Intel,FULL,0,Stocks Technologies
 Johnson&Johnson,CLOSEONLY,0,Stocks Healthcare
 JPMorgan,FULL,0,Stocks Finance
 Michael_Kors,FULL,0,Stocks Luxury
-Lenovo,DISABLED,0,Stocks Technologies
 Mastercard,FULL,0,Stocks Finance
 McDonald,FULL,0,Stocks Consumer Services
-Microsoft,FULL,0,Stocks Technologies
 Nike,FULL,0,Stocks Consumer Goods
-Netflix,FULL,0,Stocks Technologies
-nVidia,FULL,0,Stocks Technologies
-Oracle,FULL,0,Stocks Technologies
-Salesforce,FULL,0,Stocks Technologies
 Petrobras,FULL,0,Stocks Energy
 Pfizer,FULL,0,Stocks Healthcare
 Philip_Morris,FULL,0,Stocks Consumer Goods
@@ -100,10 +84,7 @@ Procter&Gamble,FULL,0,Stocks Consumer Goods
 PVH,FULL,0,Stocks Luxury
 Ralph_Lauren,FULL,0,Stocks Luxury
 Starbucks,FULL,0,Stocks Consumer Services
-Snap,FULL,0,Stocks Technologies
 SQM,FULL,0,Stocks Materials
-Spotify,FULL,0,Stocks Technologies
-Tencent,DISABLED,0,Stocks Technologies
 Tesla,FULL,0,Stocks Automobile industries
 Toyota,CLOSEONLY,0,Stocks Automobile industries
 TripAdvisor,FULL,0,Stocks Consumer Services
@@ -184,17 +165,12 @@ EDF,CLOSEONLY,0,Stocks Energy
 ENEL,FULL,0,Stocks Energy
 REP,FULL,0,Stocks Energy
 BAS,FULL,0,Stocks Industrials
-DG,FULL,0,Stocks Technologies
-SAP,FULL,0,Stocks Technologies
-SIE,FULL,0,Stocks Technologies
 UBER,FULL,0,Stocks Consumer Services
-PINS,FULL,0,Stocks Technologies
 RNO,FULL,0,Stocks Automobile industries
 LTM,FULL,0,Stocks Consumer Services
 ENIC,FULL,0,Stocks Energy
 BNP,FULL,0,Stocks Finance
 AIR,FULL,0,Stocks Industrials
-SK,DISABLED,0,Stocks Technologies
 MRNA,FULL,0,Stocks Healthcare
 GILD,FULL,0,Stocks Healthcare
 XTZUSD,FULL,0,Crypto
@@ -225,7 +201,6 @@ GME,FULL,0,Stocks Consumer Goods
 AMC,FULL,0,Stocks Consumer Services
 SPCE,FULL,0,Stocks Consumer Goods
 HOOD,FULL,0,Stocks Finance
-GTLB,FULL,0,Stocks Technologies
 CMPUSD,FULL,0,Crypto
 DOTUSD,FULL,0,Crypto
 ICPUSD,FULL,0,Crypto
@@ -236,13 +211,11 @@ SOLUSD,FULL,0,Crypto
 UNIUSD,FULL,0,Crypto
 VETUSD,FULL,0,Crypto
 ZRXUSD,FULL,0,Crypto
-MNTV,CLOSEONLY,0,Stocks Technologies
 NIY,FULL,0,Indices Asia
 NIYCash,FULL,0,Indices Asia
 XU,CLOSEONLY,0,Indices Asia
 APEUSD,FULL,0,Crypto
 GMTUSD,FULL,0,Crypto
-META,FULL,0,Stocks Technologies
 EC,FULL,0,Stocks Energy
 BBVA,CLOSEONLY,0,Stocks Finance
 CIB,FULL,0,Stocks Finance
@@ -281,7 +254,6 @@ BNBUSD,FULL,0,Crypto
 SUIUSD,FULL,0,Crypto
 SUSHIUSD,FULL,0,Crypto
 WLDUSD,FULL,0,Crypto
-ANT,FULL,0,Stocks Technologies
 XAUT,FULL,0,Spot Metals
 sDump_1000,FULL,0,Synthetics
 sPump_1000,FULL,0,Synthetics
